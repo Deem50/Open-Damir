@@ -1,0 +1,134 @@
+createOrReplace
+
+	table _Mesures
+
+		/// Somme des dépenses présentées au remboursement (PRS_PAI_MNT).
+		measure 'Dépense totale' = SUM ( F_REMBOURSEMENTS[depense_totale] )
+			formatString: #,0 €
+			displayFolder: 1. Montants
+
+		/// Somme des montants versés par l'Assurance maladie (PRS_REM_MNT).
+		measure 'Montant remboursé' = SUM ( F_REMBOURSEMENTS[montant_rembourse] )
+			formatString: #,0 €
+			displayFolder: 1. Montants
+
+		/// Dépense totale moins montant remboursé.
+		measure 'Reste à charge' = SUM ( F_REMBOURSEMENTS[reste_a_charge] )
+			formatString: #,0 €
+			displayFolder: 1. Montants
+
+		/// Taux pondéré : montant remboursé / dépense totale. Remplace la moyenne simple des taux par ligne.
+		measure 'Taux de remboursement' = DIVIDE ( [Montant remboursé], [Dépense totale] )
+			formatString: 0.0 %;-0.0 %;0.0 %
+			displayFolder: 1. Montants
+
+		/// Montant remboursé aux bénéficiaires de la Complémentaire santé solidaire.
+		measure 'Montant remboursé C2S' = CALCULATE ( [Montant remboursé], D_BENEFICIAIRE[libelle_statut_cmu] = "Bénéficiaire de la C2S" )
+			formatString: #,0 €
+			displayFolder: 1. Montants
+
+		measure 'Part C2S' = DIVIDE ( [Montant remboursé C2S], [Montant remboursé] )
+			formatString: 0.0 %;-0.0 %;0.0 %
+			displayFolder: 1. Montants
+
+		/// Open DAMIR est agrégé : id_beneficiaire est un profil (âge x sexe x région x statut C2S), pas une personne.
+		measure 'Montant moyen par profil' = DIVIDE ( [Montant remboursé], DISTINCTCOUNT ( F_REMBOURSEMENTS[id_beneficiaire] ) )
+			formatString: #,0 €
+			displayFolder: 1. Montants
+
+		measure "Nombre d'actes" = SUM ( F_REMBOURSEMENTS[nb_actes] )
+			formatString: #,0
+			displayFolder: 2. Volumes
+
+		measure 'Montant moyen par acte' = DIVIDE ( [Montant remboursé], [Nombre d'actes] )
+			formatString: #,0.00 €
+			displayFolder: 2. Volumes
+
+		measure 'Montant remboursé M-1' = ```
+				VAR _mois = MAX ( D_TEMPS[mois_soin] )
+				RETURN
+				    CALCULATE ( [Montant remboursé], REMOVEFILTERS ( D_TEMPS ), D_TEMPS[mois_soin] = EDATE ( _mois, -1 ) )
+				```
+			formatString: #,0 €
+			displayFolder: 3. Évolutions
+
+		measure 'Évolution montant remboursé vs M-1' = ```
+				VAR _prec = [Montant remboursé M-1]
+				RETURN
+				    IF ( HASONEVALUE ( D_TEMPS[mois_soin] ) && NOT ISBLANK ( _prec ), DIVIDE ( [Montant remboursé] - _prec, _prec ) )
+				```
+			formatString: +0.0 %;-0.0 %;0.0 %
+			displayFolder: 3. Évolutions
+
+		measure 'Reste à charge M-1' = ```
+				VAR _mois = MAX ( D_TEMPS[mois_soin] )
+				RETURN
+				    CALCULATE ( [Reste à charge], REMOVEFILTERS ( D_TEMPS ), D_TEMPS[mois_soin] = EDATE ( _mois, -1 ) )
+				```
+			formatString: #,0 €
+			displayFolder: 3. Évolutions
+
+		measure 'Évolution reste à charge vs M-1' = ```
+				VAR _prec = [Reste à charge M-1]
+				RETURN
+				    IF ( HASONEVALUE ( D_TEMPS[mois_soin] ) && NOT ISBLANK ( _prec ), DIVIDE ( [Reste à charge] - _prec, _prec ) )
+				```
+			formatString: +0.0 %;-0.0 %;0.0 %
+			displayFolder: 3. Évolutions
+
+		measure 'Lignes taux négatif' = CALCULATE ( COUNTROWS ( F_REMBOURSEMENTS ), F_REMBOURSEMENTS[taux_remboursement] < 0 )
+			formatString: #,0
+			displayFolder: 4. Qualité des données
+
+		measure 'Lignes taux supérieur à 100 %' = CALCULATE ( COUNTROWS ( F_REMBOURSEMENTS ), F_REMBOURSEMENTS[taux_remboursement] > 1 )
+			formatString: #,0
+			displayFolder: 4. Qualité des données
+
+		measure 'Lignes taux manquant' = CALCULATE ( COUNTROWS ( F_REMBOURSEMENTS ), ISBLANK ( F_REMBOURSEMENTS[taux_remboursement] ) )
+			formatString: #,0
+			displayFolder: 4. Qualité des données
+
+		measure 'Lignes totales' = COUNTROWS ( F_REMBOURSEMENTS )
+			formatString: #,0
+			displayFolder: 4. Qualité des données
+
+		measure 'Part de lignes en anomalie' = DIVIDE ( [Lignes taux négatif] + [Lignes taux supérieur à 100 %], [Lignes totales] )
+			formatString: 0.00 %
+			displayFolder: 4. Qualité des données
+
+		measure 'Indicateur choisi' = ```
+				SWITCH (
+				    SELECTEDVALUE ( ChoixMesure[Mesure] ),
+				    "depense_totale", [Dépense totale],
+				    "montant_rembourse", [Montant remboursé],
+				    "reste_a_charge", [Reste à charge],
+				    "nb_actes", [Nombre d'actes],
+				    [Montant remboursé]
+				)
+				```
+			formatString: #,0
+			displayFolder: 5. Indicateur dynamique
+
+		measure 'Titre indicateur choisi' = ```
+				SWITCH (
+				    SELECTEDVALUE ( ChoixMesure[Mesure] ),
+				    "depense_totale", "Dépense totale par caisse régionale",
+				    "reste_a_charge", "Reste à charge par caisse régionale",
+				    "nb_actes", "Nombre d'actes par caisse régionale",
+				    "Montant remboursé par caisse régionale"
+				)
+				```
+			displayFolder: 5. Indicateur dynamique
+
+		measure 'Source et période' = "Source : Open DAMIR (Assurance maladie, tous régimes) · Soins de " & FORMAT ( MIN ( D_TEMPS[mois_soin] ), "mmmm yyyy" ) & " à " & FORMAT ( MAX ( D_TEMPS[mois_soin] ), "mmmm yyyy" )
+			displayFolder: 6. Libellés
+
+		column Valeur
+			isHidden
+			isNameInferred
+			sourceColumn: [Value]
+
+		partition _Mesures = calculated
+			mode: import
+			source = {BLANK()}
+

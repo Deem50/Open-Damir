@@ -1,0 +1,112 @@
+table F_REMBOURSEMENTS
+	lineageTag: a1a8b743-d5d2-4568-8246-3376ae964be1
+
+
+	column id_beneficiaire
+		isHidden
+		dataType: int64
+		formatString: 0
+		lineageTag: bbf015f9-1959-426a-b673-3863fd4e4fe9
+		summarizeBy: none
+		sourceColumn: id_beneficiaire
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_organisme
+		isHidden
+		dataType: int64
+		formatString: 0
+		lineageTag: 42a011bb-3431-475e-b45f-387123ec0d62
+		summarizeBy: none
+		sourceColumn: id_organisme
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_prestation
+		isHidden
+		dataType: int64
+		formatString: 0
+		lineageTag: d9cd4a0e-a777-44dc-ac2f-d3ae00e07f1a
+		summarizeBy: none
+		sourceColumn: id_prestation
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_temps
+		isHidden
+		dataType: int64
+		formatString: 0
+		lineageTag: 98ca69b5-a4d8-44c6-88ec-edc46bd484b9
+		summarizeBy: none
+		sourceColumn: id_temps
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_actes
+		isHidden
+		dataType: double
+		lineageTag: 556c9f3b-e4a9-4bcd-a54e-c597c5a84df6
+		summarizeBy: sum
+		sourceColumn: nb_actes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column depense_totale
+		isHidden
+		dataType: double
+		lineageTag: 32597cdb-a961-48ba-8bde-7f9107b4523b
+		summarizeBy: sum
+		sourceColumn: depense_totale
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column montant_rembourse
+		isHidden
+		dataType: double
+		lineageTag: d088c931-7641-4bc4-83e2-2fae1c128091
+		summarizeBy: sum
+		sourceColumn: montant_rembourse
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column reste_a_charge
+		isHidden
+		dataType: double
+		lineageTag: 87dc21e0-9968-458a-9fc8-a0c1026f8034
+		summarizeBy: sum
+		sourceColumn: reste_a_charge
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column taux_remboursement
+		isHidden
+		dataType: double
+		lineageTag: d8d5bb89-3616-4544-93cf-9a7a319fa432
+		summarizeBy: sum
+		sourceColumn: taux_remboursement
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition F_REMBOURSEMENTS = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DossierDonnees & "model\F_REMBOURSEMENTS.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),
+				    #"Type modifié" = Table.TransformColumnTypes(Source,{{"taux_remboursement", Percentage.Type}})
+				in
+				    #"Type modifié"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "6dc055f42b4e83072007",
+  "position": {
+    "x": 10,
+    "y": 96,
+    "z": 0,
+    "height": 610,
+    "width": 270,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "distribution_cles_dim (1)"
+                    }
+                  },
+                  "Property": "variable"
+                }
+              },
+              "queryRef": "distribution_cles_dim (1).variable",
+              "nativeQueryRef": "variable",
+              "displayName": "Variable"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "distribution_cles_dim (1)"
+                    }
+                  },
+                  "Property": "valeur"
+                }
+              },
+              "queryRef": "Sum(distribution_cles_dim (1).valeur)",
+              "nativeQueryRef": "valeur",
+              "displayName": "Code"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "distribution_cles_dim (1)"
+                    }
+                  },
+                  "Property": "nb"
+                }
+              },
+              "queryRef": "Sum(distribution_cles_dim (1).nb)",
+              "nativeQueryRef": "nb",
+              "displayName": "Nb lignes"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Distribution des codes'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#24446C'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

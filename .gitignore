@@ -1,0 +1,16 @@
+# Données (trop lourdes pour Git)
+data/model/
+*.parquet
+*.duckdb
+data/raw/
+data/staging/
+logs/
+pipeline/.venv/
+*.csv.gz
+*.part
+
+# Fichiers Power BI binaires et caches
+*.pbix
+_archive/
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

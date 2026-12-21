@@ -1,0 +1,60 @@
+table D_PRESTATION
+	lineageTag: 1838618e-8bfe-49ae-89d0-c05506e2a3ae
+
+	column id_prestation
+		isHidden
+		dataType: int64
+		formatString: 0
+		lineageTag: c2c85c2d-beaf-427e-8499-2fe02f3fc991
+		summarizeBy: none
+		sourceColumn: id_prestation
+
+		annotation SummarizationSetBy = Automatic
+
+	column nature_prestation
+		isHidden
+		dataType: int64
+		formatString: 0
+		lineageTag: 6102c776-84cd-4718-b95f-592b2bbeefee
+		summarizeBy: none
+		sourceColumn: nature_prestation
+
+		annotation SummarizationSetBy = Automatic
+
+	column type_remboursement
+		isHidden
+		dataType: int64
+		formatString: 0
+		lineageTag: 408d5050-8450-4e11-b388-198cc0c6295f
+		summarizeBy: none
+		sourceColumn: type_remboursement
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Type de prestation'
+		dataType: string
+		lineageTag: 129e2338-8efb-49a2-9fa7-e976b64e7728
+		summarizeBy: none
+		sourceColumn: Type de prestation
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Type de remboursement'
+		dataType: string
+		lineageTag: 521291d5-eda6-414a-be6d-63db8a3656cd
+		summarizeBy: none
+		sourceColumn: libelle_remboursement
+
+		annotation SummarizationSetBy = Automatic
+
+	partition D_PRESTATION = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DossierDonnees & "model\D_PRESTATION.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),
+				    #"Colonnes renommées" = Table.RenameColumns(Source,{{"libelle_nature_prestation", "Type de prestation"}})
+				in
+				    #"Colonnes renommées"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,3987 @@
+cultureInfo fr-FR
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "d_organisme": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_ORGANISME"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "d organisme": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "D_ORGANISME": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_organisme.id_organisme": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_ORGANISME",
+			          "ConceptualProperty": "id_organisme"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id organisme": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_organisme": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification organisme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity organisme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier organisme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential organisme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "d_organisme.code_organisme": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_ORGANISME",
+			          "ConceptualProperty": "code_organisme"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "code organisme": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "code_organisme": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "key organisme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "d_organisme.libelle_organisme": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_ORGANISME",
+			          "ConceptualProperty": "Organisme"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "organisme": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_prestation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_PRESTATION"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "d prestation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "D_PRESTATION": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_prestation.id_prestation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_PRESTATION",
+			          "ConceptualProperty": "id_prestation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id prestation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_prestation": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "d_prestation.nature_prestation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_PRESTATION",
+			          "ConceptualProperty": "nature_prestation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nature prestation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nature_prestation": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_prestation.type_remboursement": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_PRESTATION",
+			          "ConceptualProperty": "type_remboursement"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "type remboursement": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "type_remboursement": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "category remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "genre remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "manner remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "variety remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "brand remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "class remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "kind remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "style remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "form remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "grouping remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "d_prestation.type_de_prestation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_PRESTATION",
+			          "ConceptualProperty": "Type de prestation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "type de prestation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "category de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "genre de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "manner de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "variety de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "brand de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "class de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "kind de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "style de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "form de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "grouping de prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "d_prestation.libelle_remboursement": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_PRESTATION",
+			          "ConceptualProperty": "libelle_remboursement"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "libelle remboursement": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "libelle_remboursement": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "d temp": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "D_TEMPS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "temp": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "d fill-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "d stand-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "fill-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "stand-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp.id_temp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "ConceptualProperty": "id_temps"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id temp": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_temps": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "temp": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification temp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity temp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier temp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential temp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "id fill-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "id stand-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "fill-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "stand-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp.mois_soin": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "ConceptualProperty": "mois_soin"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mois soin": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mois_soin": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "d_temp.mois_soin.hiérarchie_de_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "VariationSource": "mois_soin",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hiérarchie de dates"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hiérarchie de date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hiérarchie de moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hiérarchie de period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp.mois_soin.année": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "VariationSource": "mois_soin",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hiérarchie de dates",
+			          "HierarchyLevel": "Année"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "année": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mois soin année": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp.mois_soin.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "VariationSource": "mois_soin",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hiérarchie de dates",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mois soin trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp.mois_soin.mois": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "VariationSource": "mois_soin",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hiérarchie de dates",
+			          "HierarchyLevel": "Mois"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mois": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mois soin mois": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp.mois_soin.jour": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "VariationSource": "mois_soin",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hiérarchie de dates",
+			          "HierarchyLevel": "Jour"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jour": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mois soin jour": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp.annee_soin": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "ConceptualProperty": "annee_soin"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "annee soin": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "annee_soin": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp.mois": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "ConceptualProperty": "mois"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mois": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_temp.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_TEMPS",
+			          "ConceptualProperty": "trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "d beneficiaire": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "D_BENEFICIAIRE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire.id_beneficiaire": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE",
+			          "ConceptualProperty": "id_beneficiaire"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id beneficiaire": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire.tranche_age": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE",
+			          "ConceptualProperty": "tranche_age"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tranche age": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tranche_age": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "age": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "tranche oldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "oldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "tranche stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "tranche phase": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "phase": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "tranche era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tranche epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire.libelle_age": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE",
+			          "ConceptualProperty": "libelle_age"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "libelle age": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "libelle_age": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "libelle oldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "libelle stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "libelle phase": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "libelle era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "libelle epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "libelle period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire.sexe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE",
+			          "ConceptualProperty": "sexe"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sexe": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire.sex": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE",
+			          "ConceptualProperty": "Sex"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sex": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "masculinity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "femininity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "gender": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire.region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE",
+			          "ConceptualProperty": "region"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        },
+			        {
+			          "province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire.région": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE",
+			          "ConceptualProperty": "Région"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "région": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire.statut_cmu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE",
+			          "ConceptualProperty": "statut_cmu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "statut cmu": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "statut_cmu": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_beneficiaire.libelle_statut_cmu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_BENEFICIAIRE",
+			          "ConceptualProperty": "libelle_statut_cmu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "libelle statut cmu": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "libelle_statut_cmu": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "f remboursement": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "F_REMBOURSEMENTS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.id_beneficiaire": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "id_beneficiaire"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id beneficiaire": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.id_organisme": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "id_organisme"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id organisme": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_organisme": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification organisme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity organisme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier organisme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential organisme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.id_prestation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "id_prestation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id prestation": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_prestation": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential prestation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.id_temp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "id_temps"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id temp": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_temps": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "temp": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification temp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity temp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier temp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential temp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "id fill-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "id stand-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "fill-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "stand-in": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.nb_acte": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "nb_actes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nb acte": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nb_actes": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.depense_totale": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "depense_totale"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "depense totale": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "depense_totale": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.montant_rembourse": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "montant_rembourse"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "montant rembourse": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "montant_rembourse": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.reste_a_charge": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "reste_a_charge"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "reste a charge": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "reste_a_charge": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.taux_remboursement": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "taux_remboursement"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "taux remboursement": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "taux_remboursement": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.nb_taux_negatifs": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "nb_taux_negatifs"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nb taux negatifs": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nb_taux_negatifs": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.nb_taux_plus_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "nb_taux_plus1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nb taux plus 1": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nb_taux_plus1": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.montant_remb_mo_M": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "Montant_Remb_MoM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "montant remb mo M": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Montant_Remb_MoM": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.reste_charge_mo_M": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "Reste_Charge_MoM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "reste charge mo M": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Reste_Charge_MoM": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.avg_taux_remboursement": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "Avg_Taux_Remboursement"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg taux remboursement": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Avg_Taux_Remboursement": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "average taux remboursement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.nb_taux_entre_0_et_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "nb_taux_entre_0_et_1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nb taux entre 0 et 1": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nb_taux_entre_0_et_1": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.montant_C2S": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "Montant_C2S"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "montant C2S": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Montant_C2S": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.montant_moyen_par_beneficiaire": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "Montant_moyen_par_beneficiaire"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "montant moyen par beneficiaire": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Montant_moyen_par_beneficiaire": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "f_remboursement.valeur_choisie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_REMBOURSEMENTS",
+			          "ConceptualProperty": "ValeurChoisie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valeur choisie": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ValeurChoisie": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "choix_mesure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ChoixMesure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "choix mesure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ChoixMesure": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "choix_mesure.mesure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ChoixMesure",
+			          "ConceptualProperty": "Mesure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mesure": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "choix_mesure.titre_mesure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ChoixMesure",
+			          "ConceptualProperty": "TitreMesure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titre mesure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TitreMesure": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_organisme.libelle_organisme1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "D_ORGANISME",
+			          "ConceptualProperty": "libelle_organisme"
+			        }
+			      },
+			      "State": "Generated"
+			    }
+			  },
+			  "Relationships": {
+			    "d_temp_mois_soin_trimestre_has_d_temp_mois_soin_mois": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp.mois_soin.trimestre": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.trimestre"
+			          }
+			        },
+			        "d_temp.mois_soin.mois": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.mois"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.trimestre"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.mois"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_moises"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.mois"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "moises_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.mois"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "d_temp.mois_soin.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "moises_are_in_trimestres"
+			        }
+			      ]
+			    },
+			    "d_temp_mois_soin_année_has_d_temp_mois_soin_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp.mois_soin.année": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.année"
+			          }
+			        },
+			        "d_temp.mois_soin.trimestre": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.année"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "années_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.trimestre"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.année"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_années"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "d_temp.mois_soin.année"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_années"
+			        }
+			      ]
+			    },
+			    "d_temp_mois_soin_hiérarchie_de_date_has_d_temp_mois_soin_jour": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp.mois_soin.hiérarchie_de_date": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.hiérarchie_de_date"
+			          }
+			        },
+			        "d_temp.mois_soin.jour": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.jour"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.hiérarchie_de_date"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.jour"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hiérarchie_de_dates_have_jour"
+			        }
+			      ]
+			    },
+			    "d_temp_mois_soin_hiérarchie_de_date_has_d_temp_mois_soin_mois": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp.mois_soin.hiérarchie_de_date": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.hiérarchie_de_date"
+			          }
+			        },
+			        "d_temp.mois_soin.mois": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.mois"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.hiérarchie_de_date"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.mois"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hiérarchie_de_dates_have_moises"
+			        }
+			      ]
+			    },
+			    "d_temp_mois_soin_hiérarchie_de_date_has_d_temp_mois_soin_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp.mois_soin.hiérarchie_de_date": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.hiérarchie_de_date"
+			          }
+			        },
+			        "d_temp.mois_soin.trimestre": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.hiérarchie_de_date"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hiérarchie_de_dates_have_trimestres"
+			        }
+			      ]
+			    },
+			    "d_temp_mois_soin_hiérarchie_de_date_has_d_temp_mois_soin_année": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp.mois_soin.hiérarchie_de_date": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.hiérarchie_de_date"
+			          }
+			        },
+			        "d_temp.mois_soin.année": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.année"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.hiérarchie_de_date"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.année"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hiérarchie_de_dates_have_années"
+			        }
+			      ]
+			    },
+			    "d_temp_mois_soin_has_hiérarchie_de_date": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp.mois_soin": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin"
+			          }
+			        },
+			        "d_temp.mois_soin.hiérarchie_de_date": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.hiérarchie_de_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.hiérarchie_de_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mois_soins_have_hiérarchie_de_dates"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_d_beneficiaire": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_d_beneficiaires"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_f_remboursements"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_d_temp": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "d_temp": {
+			          "Target": {
+			            "Entity": "d_temp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "d_temp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_d_temps"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_temps_have_f_remboursements"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_d_prestation": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "d_prestation": {
+			          "Target": {
+			            "Entity": "d_prestation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "d_prestation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_d_prestations"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_prestation"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_prestations_have_f_remboursements"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_d_organisme": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "d_organisme": {
+			          "Target": {
+			            "Entity": "d_organisme"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "d_organisme"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_d_organismes"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_organisme"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_organismes_have_f_remboursements"
+			        }
+			      ]
+			    },
+			    "choix_mesure_has_titre_mesure": {
+			      "Binding": {
+			        "ConceptualEntity": "ChoixMesure"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "choix_mesure": {
+			          "Target": {
+			            "Entity": "choix_mesure"
+			          }
+			        },
+			        "choix_mesure.titre_mesure": {
+			          "Target": {
+			            "Entity": "choix_mesure.titre_mesure"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "choix_mesure"
+			            },
+			            "Object": {
+			              "Role": "choix_mesure.titre_mesure"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "choix_mesures_have_titre_mesure"
+			        }
+			      ]
+			    },
+			    "choix_mesure_has_mesure": {
+			      "Binding": {
+			        "ConceptualEntity": "ChoixMesure"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "choix_mesure": {
+			          "Target": {
+			            "Entity": "choix_mesure"
+			          }
+			        },
+			        "choix_mesure.mesure": {
+			          "Target": {
+			            "Entity": "choix_mesure.mesure"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "choix_mesure"
+			            },
+			            "Object": {
+			              "Role": "choix_mesure.mesure"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "choix_mesures_have_mesures"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_valeur_choisie": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.valeur_choisie": {
+			          "Target": {
+			            "Entity": "f_remboursement.valeur_choisie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.valeur_choisie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_valeur_choisie"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_montant_moyen_par_beneficiaire": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.montant_moyen_par_beneficiaire": {
+			          "Target": {
+			            "Entity": "f_remboursement.montant_moyen_par_beneficiaire"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.montant_moyen_par_beneficiaire"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_montant_moyen_par_beneficiaire"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_montant_C2S": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.montant_C2S": {
+			          "Target": {
+			            "Entity": "f_remboursement.montant_C2S"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.montant_C2S"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_montant_C2S"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_nb_taux_entre_0_et_1": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.nb_taux_entre_0_et_1": {
+			          "Target": {
+			            "Entity": "f_remboursement.nb_taux_entre_0_et_1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.nb_taux_entre_0_et_1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_nb_taux_entre_0_et_1"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_avg_taux_remboursement": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.avg_taux_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement.avg_taux_remboursement"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.avg_taux_remboursement"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_avg_taux_remboursement"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_reste_charge_mo_M": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.reste_charge_mo_M": {
+			          "Target": {
+			            "Entity": "f_remboursement.reste_charge_mo_M"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.reste_charge_mo_M"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_reste_charge_mo_M"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_montant_remb_mo_M": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.montant_remb_mo_M": {
+			          "Target": {
+			            "Entity": "f_remboursement.montant_remb_mo_M"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.montant_remb_mo_M"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_montant_remb_mo_M"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_nb_taux_plus_1": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.nb_taux_plus_1": {
+			          "Target": {
+			            "Entity": "f_remboursement.nb_taux_plus_1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.nb_taux_plus_1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_nb_taux_plus_1"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_nb_taux_negatifs": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.nb_taux_negatifs": {
+			          "Target": {
+			            "Entity": "f_remboursement.nb_taux_negatifs"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.nb_taux_negatifs"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_nb_taux_negatifs"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_taux_remboursement": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.taux_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement.taux_remboursement"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.taux_remboursement"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_taux_remboursements"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_reste_a_charge": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.reste_a_charge": {
+			          "Target": {
+			            "Entity": "f_remboursement.reste_a_charge"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.reste_a_charge"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_reste_a_charge"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_montant_rembourse": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.montant_rembourse": {
+			          "Target": {
+			            "Entity": "f_remboursement.montant_rembourse"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.montant_rembourse"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_montant_rembourses"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_depense_totale": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.depense_totale": {
+			          "Target": {
+			            "Entity": "f_remboursement.depense_totale"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.depense_totale"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_depense_totales"
+			        }
+			      ]
+			    },
+			    "f_remboursement_has_nb_acte": {
+			      "Binding": {
+			        "ConceptualEntity": "F_REMBOURSEMENTS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_remboursement": {
+			          "Target": {
+			            "Entity": "f_remboursement"
+			          }
+			        },
+			        "f_remboursement.nb_acte": {
+			          "Target": {
+			            "Entity": "f_remboursement.nb_acte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_remboursement"
+			            },
+			            "Object": {
+			              "Role": "f_remboursement.nb_acte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_remboursements_have_nb_actes"
+			        }
+			      ]
+			    },
+			    "d_beneficiaire_has_libelle_statut_cmu": {
+			      "Binding": {
+			        "ConceptualEntity": "D_BENEFICIAIRE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        },
+			        "d_beneficiaire.libelle_statut_cmu": {
+			          "Target": {
+			            "Entity": "d_beneficiaire.libelle_statut_cmu"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire.libelle_statut_cmu"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_libelle_statut_cmu"
+			        }
+			      ]
+			    },
+			    "d_beneficiaire_has_statut_cmu": {
+			      "Binding": {
+			        "ConceptualEntity": "D_BENEFICIAIRE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        },
+			        "d_beneficiaire.statut_cmu": {
+			          "Target": {
+			            "Entity": "d_beneficiaire.statut_cmu"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire.statut_cmu"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_statut_cmu"
+			        }
+			      ]
+			    },
+			    "d_beneficiaire_has_région": {
+			      "Binding": {
+			        "ConceptualEntity": "D_BENEFICIAIRE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        },
+			        "d_beneficiaire.région": {
+			          "Target": {
+			            "Entity": "d_beneficiaire.région"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire.région"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_régions"
+			        }
+			      ]
+			    },
+			    "d_beneficiaire_has_region": {
+			      "Binding": {
+			        "ConceptualEntity": "D_BENEFICIAIRE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        },
+			        "d_beneficiaire.region": {
+			          "Target": {
+			            "Entity": "d_beneficiaire.region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire.region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_regions"
+			        }
+			      ]
+			    },
+			    "d_beneficiaire_has_sex": {
+			      "Binding": {
+			        "ConceptualEntity": "D_BENEFICIAIRE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        },
+			        "d_beneficiaire.sex": {
+			          "Target": {
+			            "Entity": "d_beneficiaire.sex"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire.sex"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_sexes"
+			        }
+			      ]
+			    },
+			    "d_beneficiaire_has_sexe": {
+			      "Binding": {
+			        "ConceptualEntity": "D_BENEFICIAIRE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        },
+			        "d_beneficiaire.sexe": {
+			          "Target": {
+			            "Entity": "d_beneficiaire.sexe"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire.sexe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_sexes1"
+			        }
+			      ]
+			    },
+			    "d_beneficiaire_has_libelle_age": {
+			      "Binding": {
+			        "ConceptualEntity": "D_BENEFICIAIRE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        },
+			        "d_beneficiaire.libelle_age": {
+			          "Target": {
+			            "Entity": "d_beneficiaire.libelle_age"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire.libelle_age"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_libelle_ages"
+			        }
+			      ]
+			    },
+			    "d_beneficiaire_has_tranche_age": {
+			      "Binding": {
+			        "ConceptualEntity": "D_BENEFICIAIRE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        },
+			        "d_beneficiaire.tranche_age": {
+			          "Target": {
+			            "Entity": "d_beneficiaire.tranche_age"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire.tranche_age"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_tranche_ages"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Adjectives": [
+			              {
+			                "old": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "young": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "d_beneficiaire.tranche_age"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tranche_age_indicates_how_old_d_beneficiaires_are"
+			        }
+			      ]
+			    },
+			    "d_beneficiaire_has_id_beneficiaire": {
+			      "Binding": {
+			        "ConceptualEntity": "D_BENEFICIAIRE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire"
+			          }
+			        },
+			        "d_beneficiaire.id_beneficiaire": {
+			          "Target": {
+			            "Entity": "d_beneficiaire.id_beneficiaire"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_beneficiaire"
+			            },
+			            "Object": {
+			              "Role": "d_beneficiaire.id_beneficiaire"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_beneficiaires_have_id_beneficiaires"
+			        }
+			      ]
+			    },
+			    "d_temp_has_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp": {
+			          "Target": {
+			            "Entity": "d_temp"
+			          }
+			        },
+			        "d_temp.trimestre": {
+			          "Target": {
+			            "Entity": "d_temp.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp"
+			            },
+			            "Object": {
+			              "Role": "d_temp.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_temps_have_trimestres"
+			        }
+			      ]
+			    },
+			    "d_temp_has_mois": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp": {
+			          "Target": {
+			            "Entity": "d_temp"
+			          }
+			        },
+			        "d_temp.mois": {
+			          "Target": {
+			            "Entity": "d_temp.mois"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_temps_have_moises"
+			        }
+			      ]
+			    },
+			    "d_temp_has_annee_soin": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp": {
+			          "Target": {
+			            "Entity": "d_temp"
+			          }
+			        },
+			        "d_temp.annee_soin": {
+			          "Target": {
+			            "Entity": "d_temp.annee_soin"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp"
+			            },
+			            "Object": {
+			              "Role": "d_temp.annee_soin"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_temps_have_annee_soins"
+			        }
+			      ]
+			    },
+			    "d_temp_has_mois_soin": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp": {
+			          "Target": {
+			            "Entity": "d_temp"
+			          }
+			        },
+			        "d_temp.mois_soin": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_temps_have_mois_soins"
+			        }
+			      ]
+			    },
+			    "d_temp_has_id_temp": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp": {
+			          "Target": {
+			            "Entity": "d_temp"
+			          }
+			        },
+			        "d_temp.id_temp": {
+			          "Target": {
+			            "Entity": "d_temp.id_temp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp"
+			            },
+			            "Object": {
+			              "Role": "d_temp.id_temp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_temps_have_id_temps"
+			        }
+			      ]
+			    },
+			    "d_prestation_has_libelle_remboursement": {
+			      "Binding": {
+			        "ConceptualEntity": "D_PRESTATION"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_prestation": {
+			          "Target": {
+			            "Entity": "d_prestation"
+			          }
+			        },
+			        "d_prestation.libelle_remboursement": {
+			          "Target": {
+			            "Entity": "d_prestation.libelle_remboursement"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_prestation"
+			            },
+			            "Object": {
+			              "Role": "d_prestation.libelle_remboursement"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_prestations_have_libelle_remboursements"
+			        }
+			      ]
+			    },
+			    "d_prestation_has_type_de_prestation": {
+			      "Binding": {
+			        "ConceptualEntity": "D_PRESTATION"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_prestation": {
+			          "Target": {
+			            "Entity": "d_prestation"
+			          }
+			        },
+			        "d_prestation.type_de_prestation": {
+			          "Target": {
+			            "Entity": "d_prestation.type_de_prestation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_prestation"
+			            },
+			            "Object": {
+			              "Role": "d_prestation.type_de_prestation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_prestations_have_type_de_prestations"
+			        }
+			      ]
+			    },
+			    "d_prestation_has_type_remboursement": {
+			      "Binding": {
+			        "ConceptualEntity": "D_PRESTATION"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_prestation": {
+			          "Target": {
+			            "Entity": "d_prestation"
+			          }
+			        },
+			        "d_prestation.type_remboursement": {
+			          "Target": {
+			            "Entity": "d_prestation.type_remboursement"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_prestation"
+			            },
+			            "Object": {
+			              "Role": "d_prestation.type_remboursement"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_prestations_have_type_remboursements"
+			        }
+			      ]
+			    },
+			    "d_prestation_has_nature_prestation": {
+			      "Binding": {
+			        "ConceptualEntity": "D_PRESTATION"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_prestation": {
+			          "Target": {
+			            "Entity": "d_prestation"
+			          }
+			        },
+			        "d_prestation.nature_prestation": {
+			          "Target": {
+			            "Entity": "d_prestation.nature_prestation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_prestation"
+			            },
+			            "Object": {
+			              "Role": "d_prestation.nature_prestation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_prestations_have_nature_prestations"
+			        }
+			      ]
+			    },
+			    "d_prestation_has_id_prestation": {
+			      "Binding": {
+			        "ConceptualEntity": "D_PRESTATION"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_prestation": {
+			          "Target": {
+			            "Entity": "d_prestation"
+			          }
+			        },
+			        "d_prestation.id_prestation": {
+			          "Target": {
+			            "Entity": "d_prestation.id_prestation"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_prestation"
+			            },
+			            "Object": {
+			              "Role": "d_prestation.id_prestation"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_prestations_have_id_prestations"
+			        }
+			      ]
+			    },
+			    "d_organisme_has_libelle_organisme": {
+			      "Binding": {
+			        "ConceptualEntity": "D_ORGANISME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_organisme": {
+			          "Target": {
+			            "Entity": "d_organisme"
+			          }
+			        },
+			        "d_organisme.libelle_organisme": {
+			          "Target": {
+			            "Entity": "d_organisme.libelle_organisme"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_organisme"
+			            },
+			            "Object": {
+			              "Role": "d_organisme.libelle_organisme"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_organismes_have_organismes"
+			        }
+			      ]
+			    },
+			    "d_organisme_has_code_organisme": {
+			      "Binding": {
+			        "ConceptualEntity": "D_ORGANISME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_organisme": {
+			          "Target": {
+			            "Entity": "d_organisme"
+			          }
+			        },
+			        "d_organisme.code_organisme": {
+			          "Target": {
+			            "Entity": "d_organisme.code_organisme"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_organisme"
+			            },
+			            "Object": {
+			              "Role": "d_organisme.code_organisme"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_organismes_have_code_organismes"
+			        }
+			      ]
+			    },
+			    "d_organisme_has_id_organisme": {
+			      "Binding": {
+			        "ConceptualEntity": "D_ORGANISME"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_organisme": {
+			          "Target": {
+			            "Entity": "d_organisme"
+			          }
+			        },
+			        "d_organisme.id_organisme": {
+			          "Target": {
+			            "Entity": "d_organisme.id_organisme"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_organisme"
+			            },
+			            "Object": {
+			              "Role": "d_organisme.id_organisme"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_organismes_have_id_organismes"
+			        }
+			      ]
+			    },
+			    "d_temp_mois_soin_mois_has_d_temp_mois_soin_jour": {
+			      "Binding": {
+			        "ConceptualEntity": "D_TEMPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_temp.mois_soin.mois": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.mois"
+			          }
+			        },
+			        "d_temp.mois_soin.jour": {
+			          "Target": {
+			            "Entity": "d_temp.mois_soin.jour"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.mois"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.jour"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "moises_have_jour"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.jour"
+			            },
+			            "Object": {
+			              "Role": "d_temp.mois_soin.mois"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jour_have_moises"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "d_temp.mois_soin.jour"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "d_temp.mois_soin.mois"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jour_are_in_moises"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.0.0"
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,0 +1,103 @@
+table D_BENEFICIAIRE
+	lineageTag: f778c9e3-fd17-4355-9133-210d98e4ca7d
+
+	column id_beneficiaire
+		dataType: int64
+		formatString: 0
+		lineageTag: b935acd1-4401-41d7-a3f3-e6451475587c
+		summarizeBy: none
+		sourceColumn: id_beneficiaire
+
+		annotation SummarizationSetBy = Automatic
+
+	column tranche_age
+		dataType: int64
+		formatString: 0
+		lineageTag: fd0c6797-f545-4ab6-bfbf-0aef6b3a0f1f
+		summarizeBy: none
+		sourceColumn: tranche_age
+
+		annotation SummarizationSetBy = Automatic
+
+	column libelle_age
+		dataType: string
+		lineageTag: 0096a295-2854-4fd5-b3a6-23a7158a29d9
+		summarizeBy: none
+		sourceColumn: libelle_age
+		sortByColumn: tranche_age
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column sexe
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c460723-3ac5-441c-be7a-e3c047bd1b40
+		summarizeBy: none
+		sourceColumn: sexe
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sex
+		dataType: string
+		lineageTag: 2daba826-6f2b-488e-b285-fff12beac9be
+		summarizeBy: none
+		sourceColumn: Sex
+		sortByColumn: sexe
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: int64
+		formatString: 0
+		lineageTag: 99068b17-3a3a-416d-943f-18e213590c88
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Région
+		dataType: string
+		lineageTag: 8cff5535-6abf-4cc7-808a-bf979c6ef71d
+		summarizeBy: none
+		sourceColumn: Région
+		sortByColumn: region
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column statut_cmu
+		dataType: int64
+		formatString: 0
+		lineageTag: 419fcb24-99bd-48c8-b312-b81b2050f26b
+		summarizeBy: none
+		sourceColumn: statut_cmu
+
+		annotation SummarizationSetBy = Automatic
+
+	column libelle_statut_cmu
+		dataType: string
+		lineageTag: ec484d51-23c2-4ee3-8f50-98030e154d25
+		summarizeBy: none
+		sourceColumn: libelle_statut_cmu
+		sortByColumn: statut_cmu
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition D_BENEFICIAIRE = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DossierDonnees & "model\D_BENEFICIAIRE.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),
+				    #"Colonnes renommées" = Table.RenameColumns(Source,{{"libelle_region", "Région"}, {"libelle_sexe", "Sex"}})
+				in
+				    #"Colonnes renommées"
+
+	annotation PBI_ResultType = Table
+

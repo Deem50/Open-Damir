@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "OpenDamir_v3"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c53a5c05-3435-4f67-807a-73f7f6a14221"
+  }
+}

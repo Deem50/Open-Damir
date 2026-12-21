@@ -1,0 +1,279 @@
+table F_REMBOURSEMENTS
+	lineageTag: a1a8b743-d5d2-4568-8246-3376ae964be1
+
+	measure nb_taux_negatifs = CALCULATE(countrows('F_REMBOURSEMENTS'),'F_REMBOURSEMENTS'[taux_remboursement]<0)
+		formatString: #,0
+		lineageTag: fb1d93eb-313e-400b-841a-3db18d026f7a
+
+	measure nb_taux_plus1 = CALCULATE(countrows('F_REMBOURSEMENTS'),'F_REMBOURSEMENTS'[taux_remboursement]>1)
+		formatString: #,0
+		lineageTag: d1bc2194-9f43-4774-8800-58ab3bd1391c
+
+	measure Montant_Remb_MoM = ```
+			
+			VAR current_month = MAX(D_TEMPS[mois])
+			VAR prev_month = current_month - 1
+			
+			VAR montant_current = 
+			CALCULATE(
+			    SUM(F_REMBOURSEMENTS[montant_rembourse]),
+			    D_TEMPS[mois] = current_month
+			)
+			
+			VAR montant_prev = 
+			CALCULATE(
+			    SUM(F_REMBOURSEMENTS[montant_rembourse]),
+			    D_TEMPS[mois] = prev_month
+			)
+			
+			RETURN
+			IF(
+			    ISBLANK(montant_prev),
+			    BLANK(),
+			    DIVIDE(montant_current - montant_prev, montant_prev)
+			)
+			
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 2b1b7495-9e77-4a91-94c5-ef12b42325ba
+
+	measure Reste_Charge_MoM = ```
+			
+			VAR current_mois = MAX(D_TEMPS[mois])
+			VAR prev_mois = current_mois - 1
+			
+			VAR current_val = 
+			CALCULATE(
+			    SUM(F_REMBOURSEMENTS[depense_totale]) - SUM(F_REMBOURSEMENTS[montant_rembourse]),
+			    D_TEMPS[mois] = current_mois
+			)
+			
+			VAR prev_val = 
+			CALCULATE(
+			    SUM(F_REMBOURSEMENTS[depense_totale]) - SUM(F_REMBOURSEMENTS[montant_rembourse]),
+			    D_TEMPS[mois] = prev_mois
+			)
+			
+			RETURN
+			IF(
+			    ISBLANK(prev_val),
+			    BLANK(),
+			    DIVIDE(current_val - prev_val, prev_val)
+			)
+			
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a9ca96bb-e3db-4fab-bece-ed0c23dc6887
+
+	/// Taux pondéré : montant remboursé / dépense totale (la moyenne simple des taux par ligne était faussée par des valeurs aberrantes).
+	measure Avg_Taux_Remboursement = DIVIDE ( SUM ( F_REMBOURSEMENTS[montant_rembourse] ), SUM ( F_REMBOURSEMENTS[depense_totale] ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		lineageTag: fa41c123-75a3-415e-9928-f1a532116a24
+
+	measure nb_taux_entre_0_et_1 =
+			
+			CALCULATE(
+			    COUNTROWS(F_REMBOURSEMENTS),
+			    F_REMBOURSEMENTS[taux_remboursement] >= 0,
+			    F_REMBOURSEMENTS[taux_remboursement] <= 1
+			)
+		formatString: #,0
+		lineageTag: 91c4212c-5ba0-4753-a2b2-49a442576109
+
+	measure Montant_C2S =
+			
+			CALCULATE(
+			    SUM(F_REMBOURSEMENTS[montant_rembourse]),
+			    D_BENEFICIAIRE[libelle_statut_cmu] = "Bénéficiaire de la C2S"
+			)
+		formatString: #,0 €
+		lineageTag: 031b7039-464d-40f7-995a-bd3425bc5881
+
+	measure Montant_moyen_par_beneficiaire =
+			
+			DIVIDE(
+			    SUM(F_REMBOURSEMENTS[montant_rembourse]),
+			    DISTINCTCOUNT(F_REMBOURSEMENTS[id_beneficiaire])
+			)
+		formatString: #,0 €
+		lineageTag: abd9fba8-1331-48f7-b649-b7bab8f8999d
+
+	measure ValeurChoisie =
+			
+			SWITCH(
+			    SELECTEDVALUE(ChoixMesure[Mesure]),
+			    "depense_totale", SUM('F_REMBOURSEMENTS'[depense_totale]),
+			    "montant_rembourse", SUM('F_REMBOURSEMENTS'[montant_rembourse]),
+			    "reste_a_charge", SUM('F_REMBOURSEMENTS'[reste_a_charge]),
+			    "nb_actes", SUM('F_REMBOURSEMENTS'[nb_actes]),
+			    BLANK()
+			)
+		formatString: #,0
+		lineageTag: 18d973c3-5f80-4781-bd0e-47a197acf720
+
+	/// Somme des montants versés par l'Assurance Maladie.
+	measure 'Montant remboursé' = SUM ( F_REMBOURSEMENTS[montant_rembourse] )
+		formatString: #,0 €
+		displayFolder: Indicateurs clés
+		lineageTag: 89e5f313-5bbc-4df8-9aa7-e86c53efcbfe
+
+	/// Somme des dépenses présentées au remboursement.
+	measure 'Dépense totale' = SUM ( F_REMBOURSEMENTS[depense_totale] )
+		formatString: #,0 €
+		displayFolder: Indicateurs clés
+		lineageTag: 640aeb1b-2322-43b4-ae71-cbdb720d3a80
+
+	/// Dépense totale moins montant remboursé.
+	measure 'Reste à charge' = SUM ( F_REMBOURSEMENTS[reste_a_charge] )
+		formatString: #,0 €
+		displayFolder: Indicateurs clés
+		lineageTag: 849fcc88-1a1e-49e1-9415-f9831f9fd353
+
+	/// Taux pondéré : montant remboursé / dépense totale.
+	measure 'Taux de remboursement' = DIVIDE ( [Montant remboursé], [Dépense totale] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: Indicateurs clés
+		lineageTag: d1932105-6fff-4657-8182-5402dccfdb9e
+
+	measure 'Nombre d''actes' = SUM ( F_REMBOURSEMENTS[nb_actes] )
+		formatString: #,0
+		displayFolder: Indicateurs clés
+		lineageTag: 045a40d9-f3d5-465f-9163-bb36078816b0
+
+	/// Nombre de prestations distinctes du référentiel.
+	measure 'Prestations distinctes' = COUNTROWS ( D_PRESTATION )
+		formatString: #,0
+		displayFolder: Indicateurs clés
+		lineageTag: d3cbb457-fea9-43be-928a-7e4d891d1026
+
+	/// Open DAMIR est agrégé : un profil = tranche d'âge x sexe x région x statut C2S, pas une personne.
+	measure 'Profils bénéficiaires' = COUNTROWS ( D_BENEFICIAIRE )
+		formatString: #,0
+		displayFolder: Indicateurs clés
+		lineageTag: e1f571bb-3c7d-4b01-9760-bf5e362b1cfb
+
+	/// Part du montant remboursé versée aux bénéficiaires de la C2S.
+	measure 'Part C2S' = DIVIDE ( [Montant_C2S], [Montant remboursé] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: Indicateurs clés
+		lineageTag: 9d41eb9d-e8b6-4570-a6ee-0029b62ff7ce
+
+	measure 'Lignes totales' = COUNTROWS ( F_REMBOURSEMENTS )
+		formatString: #,0
+		displayFolder: Qualité des données
+		lineageTag: 5f447a15-bbc2-4a40-8d04-7b62c7c8e241
+
+	measure 'Lignes taux manquant' = CALCULATE ( COUNTROWS ( F_REMBOURSEMENTS ), ISBLANK ( F_REMBOURSEMENTS[taux_remboursement] ) )
+		formatString: #,0
+		displayFolder: Qualité des données
+		lineageTag: 142bc822-3e19-4967-a3c1-6e32a6de9749
+
+	/// Lignes dont le taux est négatif ou supérieur à 100 %.
+	measure 'Part de lignes en anomalie' = DIVIDE ( [nb_taux_negatifs] + [nb_taux_plus1], [Lignes totales] )
+		formatString: 0.00 %;-0.00 %;0.00 %
+		displayFolder: Qualité des données
+		lineageTag: e5a47d3e-08ee-4eaa-89fe-8a13bbe6a11e
+
+	measure 'Source et période' = "Source : Open DAMIR 2024, Assurance Maladie (tous régimes). Soins de janvier à décembre 2024."
+		displayFolder: Qualité des données
+		lineageTag: 70d7d12e-259f-46f8-b7c8-aa325cfd7f33
+
+	column id_beneficiaire
+		dataType: int64
+		formatString: 0
+		lineageTag: bbf015f9-1959-426a-b673-3863fd4e4fe9
+		summarizeBy: none
+		sourceColumn: id_beneficiaire
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_organisme
+		dataType: int64
+		formatString: 0
+		lineageTag: 42a011bb-3431-475e-b45f-387123ec0d62
+		summarizeBy: none
+		sourceColumn: id_organisme
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_prestation
+		dataType: int64
+		formatString: 0
+		lineageTag: d9cd4a0e-a777-44dc-ac2f-d3ae00e07f1a
+		summarizeBy: none
+		sourceColumn: id_prestation
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_temps
+		dataType: int64
+		formatString: 0
+		lineageTag: 98ca69b5-a4d8-44c6-88ec-edc46bd484b9
+		summarizeBy: none
+		sourceColumn: id_temps
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb_actes
+		dataType: double
+		lineageTag: 556c9f3b-e4a9-4bcd-a54e-c597c5a84df6
+		summarizeBy: sum
+		sourceColumn: nb_actes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column depense_totale
+		dataType: double
+		lineageTag: 32597cdb-a961-48ba-8bde-7f9107b4523b
+		summarizeBy: sum
+		sourceColumn: depense_totale
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column montant_rembourse
+		dataType: double
+		lineageTag: d088c931-7641-4bc4-83e2-2fae1c128091
+		summarizeBy: sum
+		sourceColumn: montant_rembourse
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column reste_a_charge
+		dataType: double
+		lineageTag: 87dc21e0-9968-458a-9fc8-a0c1026f8034
+		summarizeBy: sum
+		sourceColumn: reste_a_charge
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column taux_remboursement
+		dataType: double
+		lineageTag: d8d5bb89-3616-4544-93cf-9a7a319fa432
+		summarizeBy: sum
+		sourceColumn: taux_remboursement
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition F_REMBOURSEMENTS = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DossierDonnees & "model\F_REMBOURSEMENTS.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),
+				    #"Type modifié" = Table.TransformColumnTypes(Source,{{"taux_remboursement", Percentage.Type}})
+				in
+				    #"Type modifié"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

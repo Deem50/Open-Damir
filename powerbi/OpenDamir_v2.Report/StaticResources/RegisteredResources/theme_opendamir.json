@@ -1,0 +1,58 @@
+{
+  "name": "Open DAMIR",
+  "dataColors": ["#1F4E79", "#2E86C1", "#85C1E9", "#F39C12", "#5D6D7E", "#AEB6BF", "#117A65", "#C0392B"],
+  "foreground": "#1B2631",
+  "foregroundNeutralSecondary": "#5D6D7E",
+  "foregroundNeutralTertiary": "#AEB6BF",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F4F6F8",
+  "backgroundNeutral": "#D5DBE1",
+  "tableAccent": "#1F4E79",
+  "good": "#117A65",
+  "neutral": "#F39C12",
+  "bad": "#C0392B",
+  "maximum": "#1F4E79",
+  "center": "#85C1E9",
+  "minimum": "#EAF2F8",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1B2631"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1B2631"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#5D6D7E"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#1F4E79"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#D5DBE1"}}, "radius": 6}],
+        "dropShadow": [{"show": false}],
+        "padding": [{"top": 8, "bottom": 8, "left": 10, "right": 10}],
+        "visualHeader": [{"show": true}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F4F6F8"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#F4F6F8"}}, "transparency": 0}]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{"color": {"solid": {"color": "#1F4E79"}}, "fontSize": 22, "fontFamily": "Segoe UI Semibold"}],
+        "categoryLabels": [{"show": true, "color": {"solid": {"color": "#5D6D7E"}}, "fontSize": 10}]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{"fontColor": {"solid": {"color": "#5D6D7E"}}, "textSize": 9}],
+        "items": [{"textSize": 10}]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{"backColor": {"solid": {"color": "#1F4E79"}}, "fontColor": {"solid": {"color": "#FFFFFF"}}, "fontFamily": "Segoe UI Semibold"}],
+        "grid": [{"gridHorizontal": true, "gridHorizontalColor": {"solid": {"color": "#EAECEE"}}, "gridVertical": false}]
+      }
+    }
+  }
+}

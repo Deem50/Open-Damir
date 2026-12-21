@@ -1,0 +1,33 @@
+table ChoixMesure
+	lineageTag: b4577019-d4ce-4516-9827-4c066225bc21
+
+	measure TitreMesure =
+			
+			SWITCH(
+			    SELECTEDVALUE(ChoixMesure[Mesure]),
+			    "montant_rembourse", "Montant remboursé par organisme",
+			    "depense_totale", "Dépense totale par organisme",
+			    "reste_a_charge", "Reste à charge par organisme",
+			    "nb_actes", "Nombre d'actes par organisme",
+			    "Indicateur non sélectionné"
+			)
+		lineageTag: d5cbb901-80f3-4e1e-8f2a-32a3a1616a83
+
+	column Mesure
+		lineageTag: c3fa0546-38b5-4bec-9ab0-754af4f0c087
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mesure]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ChoixMesure = calculated
+		mode: import
+		source =
+				DATATABLE(
+				    "Mesure", STRING,
+				    { {"depense_totale"}, {"montant_rembourse"}, {"reste_a_charge"}, {"nb_actes"} }
+				)
+
+	annotation PBI_Id = 7f15a496feb94bbfb1a17d37c930c0a5
+

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "6dc055f42b4e83072007",
+  "position": {
+    "x": 16,
+    "y": 176,
+    "z": 0,
+    "height": 506,
+    "width": 620,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "distribution_cles_dim (1)"
+                    }
+                  },
+                  "Property": "variable"
+                }
+              },
+              "queryRef": "distribution_cles_dim (1).variable",
+              "nativeQueryRef": "variable"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "distribution_cles_dim (1)"
+                    }
+                  },
+                  "Property": "valeur"
+                }
+              },
+              "queryRef": "distribution_cles_dim (1).valeur",
+              "nativeQueryRef": "valeur"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "distribution_cles_dim (1)"
+                    }
+                  },
+                  "Property": "nb"
+                }
+              },
+              "queryRef": "distribution_cles_dim (1).nb",
+              "nativeQueryRef": "nb"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Nombre de lignes par valeur de chaque variable codée'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

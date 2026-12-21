@@ -1,0 +1,27 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DossierDonnees","D_ORGANISME","D_PRESTATION","D_TEMPS","D_BENEFICIAIRE","F_REMBOURSEMENTS","distribution_cles_dim (1)"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table D_ORGANISME
+ref table D_PRESTATION
+ref table D_TEMPS
+ref table DateTableTemplate_3412627a-d666-4b18-aea8-9b1b4b5c61f4
+ref table LocalDateTable_3c4428fa-f2f5-473d-8478-65912404c45d
+ref table D_BENEFICIAIRE
+ref table F_REMBOURSEMENTS
+ref table ChoixMesure
+ref table 'distribution_cles_dim (1)'
+ref table _Mesures
+
+ref cultureInfo fr-FR
+

@@ -1,0 +1,41 @@
+table 'distribution_cles_dim (1)'
+	lineageTag: 970335d2-a49a-415d-804d-9e89c43c889f
+
+	column variable
+		dataType: string
+		lineageTag: 98c598cf-5425-4a89-9772-96ded57da58e
+		summarizeBy: none
+		sourceColumn: variable
+
+		annotation SummarizationSetBy = Automatic
+
+	column valeur
+		dataType: int64
+		formatString: 0
+		lineageTag: a9668d00-40d4-4c08-8866-f49d55ee0eb2
+		summarizeBy: sum
+		sourceColumn: valeur
+
+		annotation SummarizationSetBy = Automatic
+
+	column nb
+		dataType: int64
+		formatString: 0
+		lineageTag: d52670b8-fa91-4eae-b772-aff099319889
+		summarizeBy: sum
+		sourceColumn: nb
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'distribution_cles_dim (1)' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierDonnees & "quality\distribution_cles_dim.csv"),[Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"En-têtes promus" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Type modifié" = Table.TransformColumnTypes(#"En-têtes promus",{{"variable", type text}, {"valeur", Int64.Type}, {"nb", Int64.Type}})
+				in
+				    #"Type modifié"
+
+	annotation PBI_ResultType = Table
+

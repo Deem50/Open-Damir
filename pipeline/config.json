@@ -1,0 +1,7 @@
+{
+  "mois_debut": "2024-01",
+  "dossier_donnees": "data",
+  "garder_bruts": false,
+  "memoire_duckdb": "4GB",
+  "essais_site": 30
+}
