@@ -70,7 +70,7 @@ Pour aller plus loin : [dictionnaire des données](docs/dictionnaire_donnees.md)
 
 1. Lancer `pipeline/run_pipeline.bat` (Python 3.11+ requis) : il télécharge les mois publiés et produit les fichiers Parquet dans `data/model/`.
 2. Ouvrir `powerbi/OpenDamir_v3.pbip` dans Power BI Desktop.
-3. Dans *Transformer les données > Gérer les paramètres*, faire pointer **DossierDonnees** vers le dossier `data` du projet, puis **Actualiser**.
+3. Dans *Transformer les données > Gérer les paramètres*, faire pointer **DossierDonnees** vers le dossier `data` du projet (par défaut `C:\OpenDamir\data\`), puis **Actualiser**.
 
 Les données ne sont pas versionnées (trop volumineuses) : le pipeline les reconstruit.
 

@@ -1,4 +1,4 @@
-expression DossierDonnees = "C:\Projets\OpenDamir\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+expression DossierDonnees = "C:\OpenDamir\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: 6f1c2a9e-0d1b-4b8e-9a51-0b7d3c2e4f10
 
 	annotation PBI_ResultType = Text
